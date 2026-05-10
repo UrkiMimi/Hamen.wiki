@@ -13,4 +13,37 @@ Exports any edits made to `Info.dat`. Also call this at the end of your modfile.
 Prints an end message each time a map is exported (which is `GIVE IT UP FOR {counter}!!!!`). Once again call this at the end of your file.
 
 ## Info.dat edits
-fuck
+### infoDat_addRequirement(array)
+Adds mod requirements to exported difficulty. This must be an array to work correctly.
+
+Example:
+```python
+infoDat_addRequirement([
+    "Noodle Extensions",
+    "Chroma"
+])
+```
+
+### infoDat_addSuggestion(array)
+Same as `infoDat_addRequirement` but for suggested mods. Also must be an array to work properly.
+
+Example:
+```python
+infoDat_addSuggestion([
+    "Chroma"
+])
+```
+
+### infoDat_removeBaseMap() [Unstable]
+Removes the base map from being visible in Info.dat. Please use this when you are done charting your base difficulty! Also a bit unstable!
+
+### infoDat_settingsSetter()
+This allows you to force certain game options on the exported difficulty. Highly recommended you read the [Heck documentation](https://heck.aeroluna.dev/settings) when using this.
+
+Example:
+```python
+infoDat_settingsSetter(player = dict(_advancedHud=True), cPLus = dict(_mainEnabled = False))
+```
+
+### infoDat_setEditedVersion()
+Changes the last edited information to Hamen. 
