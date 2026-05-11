@@ -1,4 +1,4 @@
-The main module file contains functions for loading, editing, and exporting `Info.dat` and any difficulty you edit. 
+The main module file contains functions for loading, editing, and exporting `Info.dat` and any beatmap you edit. 
 
 ## Map importing/exporting
 Map importing and exporting is somewhat straight forward. The functions below help you import and export your maps inside your modfile. The older files will automatically be backed up with `.bak` files.
